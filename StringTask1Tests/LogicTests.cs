@@ -26,5 +26,29 @@ namespace StringTask.Program.Tests
             int index = Logic.AreUque(sentense);
             Assert.AreEqual(index, 0);
         }
+
+        [TestMethod()]
+        public void AreUqueTest3()
+        {
+            string sentense = "Helllo Hello";
+            int index = Logic.AreUque(sentense);
+            Assert.AreEqual(index, 3);
+        }
+
+        [TestMethod()]
+        public void AreUqueTest4()
+        {
+            string sentense = " ";
+            int index = Logic.AreUque(sentense);
+            Assert.AreEqual(index, 0);
+        }
+
+        [TestMethod()]
+        public void AreUqueTest5()
+        {
+            string sentense = " hello";
+            int index = Logic.AreUque(sentense);
+            Assert.AreEqual(index, 0);
+        }
     }
 }
